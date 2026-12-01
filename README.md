@@ -24,13 +24,12 @@ jupyter notebook
 ## Struktura
 | Plik | Zawartość |
 |---|---|
-| `src/data.py` | skanowanie zbioru, wybór krajów, wspólny podział train/val/test |
+| `src/data.py` | skanowanie zbioru, wybór krajów, jeden podział train/val/test dla wszystkich modeli |
 | `notebooks/01_eda.ipynb` | eksploracyjna analiza danych + utworzenie `results/splits.csv` |
 | `notebooks/02_cnn_od_zera.ipynb` | model 1 – CNN od zera |
 | `notebooks/03_resnet_finetune.ipynb` | model 2 – transfer learning |
 | `notebooks/04_clip_zero_shot.ipynb` | model 3 – CLIP (opcjonalnie) |
 | `results/` | podział danych i wyniki modeli |
 
-## Autorzy i podział zadań
-- Osoba A – …
-- Osoba B – …
+## Autor
+Projekt realizowany samodzielnie.

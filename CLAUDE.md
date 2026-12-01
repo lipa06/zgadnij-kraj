@@ -1,7 +1,7 @@
 # Projekt zaliczeniowy – Podstawy Sztucznej Inteligencji (UEP)
 
 ## Organizacja
-- Grupy max. 2-osobowe.
+- Grupy max. 2-osobowe – **ten projekt realizowany samodzielnie (1 osoba).**
 - Temat nie musi być uzgadniany (można skonsultować z prowadzącym).
 - Zbiór danych dowolny (można własny, np. związany z pracą licencjacką). Sugerowane źródła: Google Dataset Search, Hugging Face Datasets, Kaggle, „Dodatkowe zbiory danych” (Moodle).
 - **Termin oddania:** niedziela, 31 stycznia 2027, 23:59 (Moodle – „Finalny raport projektu”).
@@ -40,7 +40,7 @@
 - Kaggle: „GeoLocation – Geoguessr Images (50K)” (slug: `ubitquitin/geolocation-geoguessr-images-50k`) – ~50 tys. zdjęć Street View, folder = kraj (ok. 124–150 folderów), silnie niezbalansowany.
 - Zawężamy do **top N krajów** pod względem liczby zdjęć (domyślnie N = 25), opcjonalnie limit zdjęć na klasę.
 - Podział stratyfikowany train/val/test = 70/15/15, `SEED = 42`, zapisany raz do `results/splits.csv` – **wszystkie modele używają tego samego podziału** (kod: `src/data.py`).
-- Danych NIE trzymamy w repo (`data/` w .gitignore). Trening na Kaggle Notebooks (GPU, 30 h/tydz. na osobę).
+- Danych NIE trzymamy w repo (`data/` w .gitignore). Trening na Kaggle Notebooks (GPU, 30 h/tydz.).
 
 ### Modele (min. 2 architektury)
 1. CNN od zera (baseline).
@@ -54,13 +54,13 @@ accuracy, top-5 accuracy, macro-F1 (niezbalansowane klasy), macierz pomyłek. De
 od zera vs fine-tuning vs CLIP; z/bez augmentacji; zamrożony backbone vs pełny fine-tuning; kraje vs kontynenty (opcjonalnie).
 
 ### Struktura repo
-- `src/data.py` – skanowanie zbioru, wybór krajów, podział, zapis/odczyt splitów (wspólny – nie zmieniać bez ustalenia).
+- `src/data.py` – skanowanie zbioru, wybór krajów, podział, zapis/odczyt splitów (nie zmieniać po wygenerowaniu splits.csv).
 - `notebooks/01_eda.ipynb` – EDA + wygenerowanie `results/splits.csv`.
-- `notebooks/02_cnn_od_zera.ipynb`, `03_resnet_finetune.ipynb`, `04_clip_zero_shot.ipynb` – modele (jeden notebook = jedna osoba).
+- `notebooks/02_cnn_od_zera.ipynb`, `03_resnet_finetune.ipynb`, `04_clip_zero_shot.ipynb` – modele.
 - `results/` – splity i wyniki modeli (CSV/JSON), żeby łatwo porównać.
 
 ### Ustalenia robocze
-- Skład grupy (1 czy 2 osoby): nieustalony.
+- Projekt realizowany **samodzielnie** – bez podziału zadań.
 - **Temat zatwierdzony przez prowadzącą (2026-12-01).**
 - Wspólny kod treningu/ewaluacji: `src/train.py` (dataset, transformacje, pętla treningu, metryki, zapis wyników do `results/<nazwa>.json`). Wszystkie modele używają tych samych funkcji → porównywalne wyniki.
 - Augmentacja: **bez odbicia lustrzanego w poziomie** – zamienia stronę ruchu (lewo-/prawostronny), czyli fałszuje cechę kraju.
