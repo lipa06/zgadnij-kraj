@@ -1,0 +1,29 @@
+# Dane – za duże do repo, trzymamy na Kaggle / lokalnie
+data/
+*.zip
+
+# Wagi modeli
+*.pt
+*.pth
+*.h5
+*.ckpt
+checkpoints/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# System / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Lokalne ustawienia Claude
+.claude/settings.local.json
+
+# Pliki tymczasowe Office
+~$*
