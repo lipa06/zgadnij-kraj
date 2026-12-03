@@ -37,7 +37,7 @@
 **Rozpoznawanie kraju na podstawie zdjęcia ze Street View** – klasyfikacja obrazów (klasy = kraje).
 
 ### Dane
-- Kaggle: „GeoLocation – Geoguessr Images (50K)” (slug: `ubitquitin/geolocation-geoguessr-images-50k`) – ~50 tys. zdjęć Street View, folder = kraj (ok. 124–150 folderów), silnie niezbalansowany.
+- Kaggle: „GeoLocation – Geoguessr Images (50K)” (slug: `ubitquitin/geolocation-geoguessr-images-50k`) – ~50 tys. zdjęć Street View, 7.18 GB, układ `compressed_dataset/<Kraj>/*.jpg`, 124 foldery krajów (od 1 do ~12k zdjęć; USA ≈ 1/5 zbioru) – silnie niezbalansowany. Sprawdzone na stronie zbioru 2026-12-01.
 - Zawężamy do **top N krajów** pod względem liczby zdjęć (domyślnie N = 25), opcjonalnie limit zdjęć na klasę.
 - Podział stratyfikowany train/val/test = 70/15/15, `SEED = 42`, zapisany raz do `results/splits.csv` – **wszystkie modele używają tego samego podziału** (kod: `src/data.py`).
 - Danych NIE trzymamy w repo (`data/` w .gitignore). Trening na Kaggle Notebooks (GPU, 30 h/tydz.).
