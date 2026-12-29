@@ -1,0 +1,15 @@
+{
+  "name": "clip_linear_probe",
+  "test_metrics": {
+    "accuracy": 0.6357974546439209,
+    "top5_accuracy": 0.9260763606823721,
+    "macro_f1": 0.6241844799022149
+  },
+  "config": {
+    "model": "openai/clip-vit-base-patch32",
+    "classifier": "LogisticRegression",
+    "C": 100,
+    "class_weight": "balanced"
+  },
+  "history": null
+}

@@ -1,0 +1,13 @@
+{
+  "name": "clip_zero_shot",
+  "test_metrics": {
+    "accuracy": 0.3972380178716491,
+    "top5_accuracy": 0.7755212564310858,
+    "macro_f1": 0.3777428462100802
+  },
+  "config": {
+    "model": "openai/clip-vit-base-patch32",
+    "prompt": "a Google Street View photo taken in {kraj}"
+  },
+  "history": null
+}

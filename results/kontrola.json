@@ -1,0 +1,41 @@
+{
+  "kontrola_interfejsu_model_D": {
+    "oryginał": {
+      "accuracy": 0.5816409423233144,
+      "top5_accuracy": 0.8572975900352018,
+      "macro_f1": 0.5745064917664373
+    },
+    "bez interfejsu": {
+      "accuracy": 0.5746005957216356,
+      "top5_accuracy": 0.8567560249119957,
+      "macro_f1": 0.5671239375692274
+    },
+    "zasłonięte inne miejsca": {
+      "accuracy": 0.5737882480368264,
+      "top5_accuracy": 0.851069591118332,
+      "macro_f1": 0.5647330083347754
+    },
+    "tylko interfejs": {
+      "accuracy": 0.02843216896831844,
+      "top5_accuracy": 0.21283509341998375,
+      "macro_f1": 0.0022122728469844612
+    }
+  },
+  "roznice_wzgledem_D_pp": {
+    "E": [
+      -1.44,
+      -3.06,
+      0.11
+    ],
+    "F": [
+      -18.44,
+      -20.47,
+      -16.44
+    ],
+    "G": [
+      5.42,
+      3.57,
+      7.28
+    ]
+  }
+}

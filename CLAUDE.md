@@ -56,7 +56,7 @@ od zera vs fine-tuning vs CLIP; z/bez augmentacji; zamrożony backbone vs pełny
 ### Struktura repo
 - `src/data.py` – skanowanie zbioru, wybór krajów, podział, zapis/odczyt splitów (nie zmieniać po wygenerowaniu splits.csv).
 - `notebooks/01_eda.ipynb` – EDA + wygenerowanie `results/splits.csv`.
-- `notebooks/02_cnn_od_zera.ipynb`, `03_resnet_finetune.ipynb`, `04_clip_zero_shot.ipynb` – modele.
+- `notebooks/02_cnn_od_zera.ipynb`, `03_resnet_finetune.ipynb`, `04_dodatkowe_eksperymenty.ipynb` – modele.
 - `results/` – splity i wyniki modeli (CSV/JSON), żeby łatwo porównać.
 
 ### Ustalenia robocze
