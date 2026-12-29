@@ -7,6 +7,16 @@ Cel: na podstawie pojedynczego zdjęcia ze Street View rozpoznać, w jakim kraju
 [GeoLocation – Geoguessr Images (50K)](https://www.kaggle.com/datasets/ubitquitin/geolocation-geoguessr-images-50k) – ok. 50 tys. zdjęć, jeden folder na kraj.
 Używamy 25 krajów z największą liczbą zdjęć, podział 70/15/15 (stratyfikowany, seed 42) zapisany w `results/splits.csv`.
 
+## Wyniki (zbiór testowy, 3693 zdjęcia, 25 krajów)
+| Wariant | Accuracy | Top-5 | Macro-F1 |
+|---|---|---|---|
+| A: CNN od zera, bez augmentacji | 48,9% | 85,4% | 0,482 |
+| B: CNN od zera, z augmentacją | 41,4% | 79,5% | 0,411 |
+| C: ResNet50, zamrożony backbone | 42,5% | 79,1% | 0,412 |
+| **D: ResNet50, pełny fine-tuning** | **58,2%** | **85,7%** | **0,575** |
+
+Losowe zgadywanie: 4%. Rekomendowany model: D.
+
 ## Jak uruchomić
 **Kaggle (zalecane – darmowe GPU):**
 1. New Notebook → *File → Import Notebook* → wybierz plik z `notebooks/`.
@@ -28,8 +38,8 @@ jupyter notebook
 | `notebooks/01_eda.ipynb` | eksploracyjna analiza danych + utworzenie `results/splits.csv` |
 | `notebooks/02_cnn_od_zera.ipynb` | model 1 – CNN od zera |
 | `notebooks/03_resnet_finetune.ipynb` | model 2 – transfer learning |
-| `notebooks/04_clip_zero_shot.ipynb` | model 3 – CLIP (opcjonalnie) |
 | `results/` | podział danych i wyniki modeli |
+| `raport/` | raport z projektu (PDF i PPTX) |
 
 ## Autor
 Projekt realizowany samodzielnie.
